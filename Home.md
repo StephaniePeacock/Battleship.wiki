@@ -1,6 +1,7 @@
 # Battleship Overview:
 
-### Project Leads: Stephanie, Michael H.
+### Project Leads: 
+* Stephanie, Michael H.
 
 ### Divisions: 
 * Admin/UI Interfaces: Stephanie, Steven
