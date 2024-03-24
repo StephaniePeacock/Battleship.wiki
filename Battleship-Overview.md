@@ -1,5 +1,3 @@
-# Battleship Overview:
-
 ### Project Leads: 
 * Stephanie, Michael H.
 
