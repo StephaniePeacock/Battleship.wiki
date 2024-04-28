@@ -49,8 +49,8 @@ The pattern is this:
 Rinse and repeat. This is called git flow (at least some part of it).
 
 _**If you merge often enough and your code changes are small enough, merge conflicts will almost never happen, therefore: **_
-RULE #1: Keep your changes reasonably small
-RULE #2: Commit local changes all the time
-RULE #2: Merge with master once a day until you close your pull request.
+- RULE #1: Keep your changes reasonably small
+- RULE #2: Commit local changes all the time
+- RULE #2: Merge with master once a day until you close your pull request.
 
 
