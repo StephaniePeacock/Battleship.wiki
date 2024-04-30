@@ -30,11 +30,12 @@ The pattern is this:
          3. `git checkout <your branch>` *remember, replace `<your branch>` with the name of the branch you've been working on.
          4. `git merge main`
          5. If there are any merge conflicts, resolve them now. If in doubt, check with the author of the code you are in conflict with. Once resolved, you're good to keep working on your branch for the day. 
-8. Run `git push` after you've made your first commit to your branch and periodically after that. 
-   Note: You might have to use `git push --set-upstream origin <your branch>` the first time if git complains. It will tell you the exact command to use automatically.
+8. Run `git publish` after you've made your first commit to your branch.
+   Note: You might have to use `git push --set-upstream origin <your branch>` instead if git complains. It will tell you the exact command to use automatically.
    - This will back up your work on the remote repository (https://github.com/StephaniePeacock/Battleship).   
 ![image](https://github.com/StephaniePeacock/Battleship/assets/40738670/97e3ab7d-1dcf-41c9-b144-4b488cc8b859)
-9. When you are done making changes for this branch, create a pull request.
+9. Run `git push` periodically to back up your latest changes.
+10. When you are done making changes for this branch, create a pull request.
     1. Go to https://github.com/StephaniePeacock/Battleship/branches
     2. Click the ... menu of your branch in the list, and select "new pull request"   
     ![image](https://github.com/StephaniePeacock/Battleship/assets/40738670/ff86bbce-77fe-4836-b65a-4da3233aebb6)
