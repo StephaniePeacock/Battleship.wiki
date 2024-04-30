@@ -1,5 +1,5 @@
 # Git Workflow
-Git flow is a way to manage multiple people merging code into the main branch with minimal conflict.
+This workflow is a way to manage multiple people merging code into the main branch with minimal conflict.
 
 The rule is this:
 - `main` branch is the main application. All roads (branches) lead to `main`.
