@@ -34,7 +34,7 @@ The pattern is this:
    Note: You might have to use `git push --set-upstream origin <your branch>` instead if git complains. It will tell you the exact command to use automatically.
    - This will back up your work on the remote repository (https://github.com/StephaniePeacock/Battleship).   
 ![image](https://github.com/StephaniePeacock/Battleship/assets/40738670/97e3ab7d-1dcf-41c9-b144-4b488cc8b859)
-9. Run `git push` periodically to back up your latest changes.
+9. Run `git push` periodically to back up your latest changes (commits).
     - Keep your changes reasonably small. In other words, your branch should represent one logical unit of code changes. One major feature. 1-5 bug fixes. etc.
     - DON'T have a branch for 2 weeks!
     - Exception: if the branch has to be open for more than a day, merge main into your branch to keep it up to date. Do this often (daily). Here is how:
