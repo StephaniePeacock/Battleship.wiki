@@ -29,7 +29,7 @@ The pattern is this:
          You need to stage all the changes you want to commit before you can commit them  
       2. Run `git add -A` to stage all untracked changes
       3. Run `git commit -m "<your commit message>"`. Note: Replace <your commit message> with your commit message, keep it less than 79 characters long.
-      4. Your work is not "saved" to the git history. 
+      4. Your work is now "saved" to the git history. 
 8. Run `git publish` after you've made your first commit to your branch.
    Note: You might have to use `git push --set-upstream origin <your branch>` instead if git complains. It will tell you the exact command to use automatically.
    - This will back up your work on the remote repository (https://github.com/StephaniePeacock/Battleship).   
